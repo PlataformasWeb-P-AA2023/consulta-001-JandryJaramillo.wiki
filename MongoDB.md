@@ -1,6 +1,4 @@
-MongoDB
-
-MongoDB es una base de datos NoSQL de código abierto, altamente escalable y orientada a documentos. Es ampliamente utilizado en aplicaciones modernas que requieren almacenar grandes volúmenes de datos no estructurados. A continuación, se presenta un proceso de instalación básico de MongoDB.
+MongoDB es una base de datos NoSQL de código abierto, altamente escalable y orientada a documentos. Es ampliamente utilizado en aplicaciones modernas que requieren almacenar grandes volúmenes de datos no estructurados. A continuación, se presenta un proceso de instalación de MongoDB.
 
 Proceso de instalación de MongoDB
 
@@ -25,8 +23,8 @@ Proceso de instalación de MongoDB
 
     Configuración de MongoDB:
     a. Crea una carpeta para almacenar los datos de MongoDB. Por ejemplo, en Windows podría ser C:\data\db y en macOS o Linux /data/db.
-    b. Abre una terminal o símbolo del sistema y ejecuta el comando mongod para iniciar el demonio de MongoDB. Asegúrate de que el directorio de datos creado anteriormente esté vacío.
-    c. Si MongoDB se inicia correctamente, verás un mensaje indicando que está a la espera de conexiones en el puerto 27017.
+    b. Abre una terminal o símbolo del sistema y ejecuta el comando mongod para iniciar el demonio de MongoDB. Asegurarse de que el directorio de datos creado anteriormente esté vacío.
+    c. Si MongoDB se inicia correctamente, saldrá un mensaje indicando que está a la espera de conexiones en el puerto 27017.
 
 
 
