@@ -8,6 +8,8 @@ Proceso de instalación de MongoDB
     a. Ejecuta el archivo de instalación descargado (.msi) y sigue las instrucciones del asistente de instalación.
     b. Asegúrate de marcar la opción "Agregar MongoDB al PATH del sistema" para facilitar el acceso a las herramientas de línea de comandos.
     c. Selecciona la carpeta de destino y completa la instalación.
+    
+    ![imagen](https://github.com/PlataformasWeb-P-AA2023/consulta-001-JandryJaramillo/assets/72988667/f4640b08-4f24-402b-b32f-e16b81d0b9ea)
 
     Instalación en macOS:
     a. Abre el archivo de instalación descargado (.tgz) y extrae el contenido.
