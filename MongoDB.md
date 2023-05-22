@@ -2,6 +2,8 @@ MongoDB es una base de datos NoSQL de código abierto, altamente escalable y ori
 
 Proceso de instalación de MongoDB
 
+![imagen](https://www.tutorialesprogramacionya.com/mongodbya/imagentema/foto001.jpg)
+
     Descarga del paquete de instalación: Accede al sitio web oficial de MongoDB (https://www.mongodb.com/es) y dirígete a la sección de descargas. Selecciona la versión adecuada para tu sistema operativo (Windows, macOS o Linux) y descarga el paquete de instalación correspondiente.
 
     Instalación en Windows:
@@ -9,8 +11,6 @@ Proceso de instalación de MongoDB
     b. Asegúrate de marcar la opción "Agregar MongoDB al PATH del sistema" para facilitar el acceso a las herramientas de línea de comandos.
     c. Selecciona la carpeta de destino y completa la instalación.
     
-    ![imagen](https://www.tutorialesprogramacionya.com/mongodbya/imagentema/foto001.jpg)
-
     Instalación en macOS:
     a. Abre el archivo de instalación descargado (.tgz) y extrae el contenido.
     b. Mueve el archivo extraído a la carpeta /usr/local/.
